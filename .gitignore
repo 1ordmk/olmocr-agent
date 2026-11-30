@@ -80,3 +80,8 @@ __pycache__
 
 docs/build
 site/
+
+# local virtualenv and caches
+.venv/
+olmocr_env/
+.pytest_cache/
